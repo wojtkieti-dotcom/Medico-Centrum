@@ -1,0 +1,495 @@
+ 
+
+ 
+
+<!DOCTYPE html> 
+
+<html lang="pl"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>Medico Centrum - Przychodnia POZ</title> 
+
+    <style> 
+
+        body { 
+
+            font-family: Arial, sans-serif; 
+
+            line-height: 1.6; 
+
+            margin: 0; 
+
+            padding: 0; 
+
+            background-color: #f9f9f9; 
+
+            color: #333; 
+
+        } 
+
+        header { 
+
+            background-color: #4CAF50; 
+
+            color: white; 
+
+            padding: 20px 0; 
+
+            text-align: center; 
+
+        } 
+
+        nav { 
+
+            background-color: #2196F3; 
+
+            overflow: hidden; 
+
+        } 
+
+        nav a { 
+
+            float: left; 
+
+            display: block; 
+
+            color: white; 
+
+            text-decoration: none; 
+
+            padding: 14px 20px; 
+
+        } 
+
+        nav a:hover { 
+
+            background-color: #0b7dda; 
+
+        } 
+
+        section { 
+
+            padding: 20px; 
+
+            max-width: 1000px; 
+
+            margin: auto; 
+
+            background-color: white; 
+
+            margin-bottom: 20px; 
+
+            box-shadow: 0 0 5px rgba(0,0,0,0.1); 
+
+        } 
+
+        h2 { 
+
+            color: #4CAF50; 
+
+        } 
+
+        table { 
+
+            width: 100%; 
+
+            border-collapse: collapse; 
+
+            margin-top: 10px; 
+
+        } 
+
+        th, td { 
+
+            border: 1px solid #ddd; 
+
+            padding: 8px; 
+
+            text-align: left; 
+
+        } 
+
+        th { 
+
+            background-color: #f2f2f2; 
+
+        } 
+
+        .button { 
+
+            display: inline-block; 
+
+            background-color: #4CAF50; 
+
+            color: white; 
+
+            padding: 10px 15px; 
+
+            text-decoration: none; 
+
+            margin-top: 10px; 
+
+        } 
+
+        .button:hover { 
+
+            background-color: #45a049; 
+
+        } 
+
+        footer { 
+
+            text-align: center; 
+
+            padding: 15px; 
+
+            background-color: #2196F3; 
+
+            color: white; 
+
+        } 
+
+    </style> 
+
+</head> 
+
+<body> 
+
+  
+
+<header> 
+
+    <h1>Przychodnia Podstawowej Opieki Zdrowotnej „Medico Centrum”</h1> 
+
+    <p>Nowoczesna opieka medyczna dla całej rodziny</p> 
+
+</header> 
+
+  
+
+<nav> 
+
+    <a href="#glowna">Strona główna</a> 
+
+    <a href="#onas">O nas</a> 
+
+    <a href="#lekarze">Nasi lekarze</a> 
+
+    <a href="#uslugi">Usługi</a> 
+
+    <a href="#rejestracja">Rejestracja</a> 
+
+    <a href="#pacjent">Dla pacjenta</a> 
+
+    <a href="#kontakt">Kontakt</a> 
+
+</nav> 
+
+  
+
+<section id="glowna"> 
+
+    <h2>Strona główna</h2> 
+
+    <p><strong>Medico Centrum</strong> to nowoczesna placówka podstawowej opieki zdrowotnej, która świadczy kompleksowe usługi medyczne dla pacjentów w różnym wieku. Zapewniamy opiekę lekarza rodzinnego, pielęgniarki oraz położnej, realizując świadczenia w zakresie profilaktyki, diagnostyki i leczenia podstawowych schorzeń. Nasza placówka wyróżnia się nowoczesnym podejściem, wysokim standardem usług i przyjazną atmosferą.</p> 
+
+    <a href="#rejestracja" class="button">Umów wizytę online</a> 
+
+</section> 
+
+  
+
+<section id="onas"> 
+
+    <h2>O nas</h2> 
+
+    <h3>Historia przychodni</h3> 
+
+    <p>Historia przychodni Medico Centrum sięga pięciu lat wstecz, kiedy została utworzona z myślą o zapewnieniu pacjentom nowoczesnej i profesjonalnej opieki medycznej. Od początku stawiamy na wysoką jakość usług, indywidualne podejście i komfort pacjentów. Z roku na rok zyskujemy nowych pacjentów przepisujących się z innych placówek.</p> 
+
+    <h3>Misja i wartości</h3> 
+
+    <p>Naszą misją jest zapewnienie pacjentom łatwego dostępu do świadczeń zdrowotnych, profesjonalnej opieki oraz wsparcia w dbaniu o zdrowie. Stawiamy na zaufanie, bezpieczeństwo i wysoki standard opieki medycznej.</p> 
+
+    <h3>Personel</h3> 
+
+    <p>Personel Medico Centrum tworzy zespół wykwalifikowanych lekarzy, pielęgniarek i położnych, stale podnoszących kompetencje, aby zapewnić opiekę zgodną z aktualną wiedzą medyczną. Dbamy o indywidualne podejście i życzliwą atmosferę.</p> 
+
+</section> 
+
+  
+
+<section id="lekarze"> 
+
+    <h2>Nasi lekarze</h2> 
+
+  
+
+    <h3>Lekarze rodzinni</h3> 
+
+    <table> 
+
+        <tr><th>Imię i nazwisko</th><th>Dni przyjęć</th><th>Godziny przyjęć</th></tr> 
+
+        <tr><td>lek. Anna Nowak</td><td>poniedziałek–piątek</td><td>08:00–15:00</td></tr> 
+
+        <tr><td>lek. Michał Wiśniewski</td><td>poniedziałek–czwartek</td><td>08:00–16:00</td></tr> 
+
+        <tr><td>lek. Paweł Mazur</td><td>wtorek–piątek</td><td>08:30–16:00</td></tr> 
+
+        <tr><td>lek. Joanna Grabowska</td><td>poniedziałek–środa</td><td>08:00–14:00</td></tr> 
+
+    </table> 
+
+  
+
+    <h3>Pediatrzy</h3> 
+
+    <table> 
+
+        <tr><th>Imię i nazwisko</th><th>Dni przyjęć</th><th>Godziny przyjęć</th></tr> 
+
+        <tr><td>lek. Tomasz Kowalski</td><td>wtorek, czwartek</td><td>09:00–14:00</td></tr> 
+
+        <tr><td>lek. Marta Dąbrowska</td><td>poniedziałek, środa</td><td>08:30–14:30</td></tr> 
+
+    </table> 
+
+  
+
+    <h3>Interniści</h3> 
+
+    <table> 
+
+        <tr><th>Imię i nazwisko</th><th>Dni przyjęć</th><th>Godziny przyjęć</th></tr> 
+
+        <tr><td>lek. Katarzyna Zielińska</td><td>poniedziałek, środa, piątek</td><td>08:30–15:30</td></tr> 
+
+        <tr><td>lek. Krzysztof Wójcik</td><td>wtorek, czwartek</td><td>11:00–17:30</td></tr> 
+
+    </table> 
+
+  
+
+    <h3>Chirurdzy</h3> 
+
+    <table> 
+
+        <tr><th>Imię i nazwisko</th><th>Dni przyjęć</th><th>Godziny przyjęć</th></tr> 
+
+        <tr><td>lek. Agnieszka Kamińska</td><td>wtorek, czwartek</td><td>10:00–14:00</td></tr> 
+
+    </table> 
+
+  
+
+    <h3>Ortopedzi</h3> 
+
+    <table> 
+
+        <tr><th>Imię i nazwisko</th><th>Dni przyjęć</th><th>Godziny przyjęć</th></tr> 
+
+        <tr><td>lek. Piotr Lewandowski</td><td>środa, piątek</td><td>07:00–13:00</td></tr> 
+
+    </table> 
+
+  
+
+    <h3>Ginekolodzy / Położnicy</h3> 
+
+    <table> 
+
+        <tr><th>Imię i nazwisko</th><th>Dni przyjęć</th><th>Godziny przyjęć</th></tr> 
+
+        <tr><td>lek. Natalia Kaczmarek</td><td>poniedziałek, piątek</td><td>08:00–13:00</td></tr> 
+
+    </table> 
+
+  
+
+    <h3>Specjaliści innych dziedzin</h3> 
+
+    <table> 
+
+        <tr><th>Imię i nazwisko</th><th>Specjalizacja</th><th>Dni przyjęć</th><th>Godziny przyjęć</th></tr> 
+
+        <tr><td>lek. Monika Piotrowska</td><td>dermatolog</td><td>środa, piątek</td><td>09:00–14:00</td></tr> 
+
+        <tr><td>lek. Łukasz Krawczyk</td><td>endokrynolog</td><td>poniedziałek, czwartek</td><td>12:00–17:00</td></tr> 
+
+        <tr><td>lek. Marcin Pawlak</td><td>okulista</td><td>wtorek, czwartek</td><td>09:30–14:30</td></tr> 
+
+        <tr><td>lek. Karolina Michalska</td><td>neurolog</td><td>środa, piątek</td><td>08:30–13:30</td></tr> 
+
+    </table> 
+
+</section> 
+
+  
+
+<section id="uslugi"> 
+
+    <h2>Usługi medyczne</h2> 
+
+    <ul> 
+
+        <li><strong>Konsultacje lekarza rodzinnego</strong> – diagnoza chorób, indywidualne podejście do pacjenta.</li> 
+
+        <li><strong>Badania diagnostyczne</strong> – badania laboratoryjne i podstawowe testy.</li> 
+
+        <li><strong>Szczepienia ochronne</strong> – dzieci, młodzież i dorośli według kalendarza szczepień.</li> 
+
+        <li><strong>Opieka pediatryczna</strong> – specjalistyczna opieka nad dziećmi, monitorowanie rozwoju.</li> 
+
+        <li><strong>Badania profilaktyczne</strong> – pakiety badań kontrolnych i porady profilaktyczne.</li> 
+
+    </ul> 
+
+  
+
+    <h3>Godziny szczepień</h3> 
+
+    <table> 
+
+        <tr><th>Dzień tygodnia</th><th>Godziny</th><th>Pokój</th></tr> 
+
+        <tr><td>Poniedziałek</td><td>09:00–12:00</td><td>Pokój 3</td></tr> 
+
+        <tr><td>Wtorek</td><td>10:00–13:00</td><td>Pokój 5</td></tr> 
+
+        <tr><td>Środa</td><td>09:30–12:30</td><td>Pokój 3</td></tr> 
+
+        <tr><td>Czwartek</td><td>11:00–14:00</td><td>Pokój 5</td></tr> 
+
+        <tr><td>Piątek</td><td>09:00–12:00</td><td>Pokój 3</td></tr> 
+
+    </table> 
+
+  
+
+    <h4>Instrukcja dla pacjentów</h4> 
+
+    <ol> 
+
+        <li>Zarejestruj wizytę online, telefonicznie lub osobiście.</li> 
+
+        <li>Przygotuj dokument tożsamości i książeczkę zdrowia dziecka.</li> 
+
+        <li>Przyjdź kilka minut wcześniej, wypełnij dokumenty i ankiety.</li> 
+
+        <li>Lekarz lub pielęgniarka przeprowadzi krótką konsultację przed szczepieniem.</li> 
+
+        <li>Po szczepieniu pozostań w poczekalni 15–20 minut na obserwację.</li> 
+
+    </ol> 
+
+</section> 
+
+  
+
+<section id="rejestracja"> 
+
+    <h2>Rejestracja</h2> 
+
+    <p>Możliwości zapisania się na wizytę:</p> 
+
+    <ul> 
+
+        <li>Rejestracja online – wygodnie i szybko</li> 
+
+        <li>Telefonicznie: <strong>789 333 652</strong></li> 
+
+        <li>Osobiście – w punkcie rejestracji przychodni</li> 
+
+    </ul> 
+
+    <p>Kontakt mailowy: <a href="mailto:rejestracja@MedicoCentrum.pl">rejestracja@MedicoCentrum.pl</a></p> 
+
+</section> 
+
+  
+
+<section id="pacjent"> 
+
+    <h2>Dla pacjenta</h2> 
+
+    <h3>Godziny otwarcia</h3> 
+
+    <ul> 
+
+        <li>Poniedziałek: 08:00–17:00</li> 
+
+        <li>Wtorek: 08:00–17:30</li> 
+
+        <li>Środa: 07:00–16:00</li> 
+
+        <li>Czwartek: 08:00–17:30</li> 
+
+        <li>Piątek: 07:00–16:00</li> 
+
+    </ul> 
+
+  
+
+    <h3>Dokumenty do pobrania</h3> 
+
+    <p>Formularze rejestracyjne, zgody pacjenta, regulaminy, ankiety zdrowotne – dostępne online i w placówce.</p> 
+
+  
+
+    <h3>Porady zdrowotne</h3> 
+
+    <p>Praktyczne informacje o profilaktyce, zdrowym stylu życia oraz wskazówki w przypadku najczęstszych dolegliwości. Zachęcamy do śledzenia krótkich filmów edukacyjnych np. „Jak poprawnie mierzyć ciśnienie”.</p> 
+
+</section> 
+
+  
+
+<section id="kontakt"> 
+
+    <h2>Kontakt</h2> 
+
+    <p><strong>Adres placówki:</strong><br> 
+
+       Przychodnia „Medico Centrum”<br> 
+
+       ul. Sienkiewicza 25, 90-057 Łódź</p> 
+
+  
+
+    <p><strong>Telefon:</strong> 789 333 652<br> 
+
+       <strong>Email:</strong> <a href="mailto:rejestracja@MedicoCentrum.pl">rejestracja@MedicoCentrum.pl</a></p> 
+
+  
+
+    <h3>Mapa dojazdu</h3> 
+
+    <p>Interaktywna mapa Google dojazdu do przychodni (można wstawić iframe z mapą na stronie).</p> 
+
+  
+
+    <h3>Formularz kontaktowy</h3> 
+
+    <p>Pacjenci mogą korzystać z formularza kontaktowego, aby umówić wizytę, zadać pytanie lub przesłać sugestie. Odpowiedzi w ciągu 24 godzin w dni robocze.</p> 
+
+</section> 
+
+  
+
+<footer> 
+
+    <p>© 2026 Medico Centrum - Wszelkie prawa zastrzeżone</p> 
+
+</footer> 
+
+  
+
+</body> 
+
+</html> 
